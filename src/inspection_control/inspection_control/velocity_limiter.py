@@ -5,7 +5,7 @@ from std_srvs.srv import SetBool
 
 
 def clamp(value, limit):
-    """把value限制在[-limit, +limit]范围内。"""
+    """把value限制在[-limit, +limit]范围内."""
     return max(-limit, min(limit, value))
 
 
