@@ -1,0 +1,25 @@
+# ROS 2 / colcon生成目录
+build/
+install/
+log/
+
+# Python缓存与测试缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 虚拟环境与编辑器
+.venv/
+venv/
+.vscode/
+.idea/
+
+# 本地凭据与临时文件
+.env
+.env.local
+*.swp
+*~
+*.bak
+*.backup_*
